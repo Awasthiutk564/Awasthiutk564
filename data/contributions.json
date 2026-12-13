@@ -1,12 +1,12 @@
 {
   "username": "Awasthiutk564",
-  "generated_at": "2026-12-12T22:12:48Z",
+  "generated_at": "2026-12-13T21:40:17Z",
   "range": {
-    "start": "2025-12-07",
-    "end": "2026-12-12"
+    "start": "2025-12-14",
+    "end": "2026-12-13"
   },
-  "total_contributions": 234,
-  "active_days": 59,
+  "total_contributions": 222,
+  "active_days": 55,
   "avg_per_active_day": 4.0,
   "current_streak": {
     "length": 0,
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-12",
-      "total": 13
+      "total": 1
     },
     {
       "month": "2026-01",
@@ -77,34 +77,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2025-12-07",
-      "count": 1
-    },
-    {
-      "date": "2025-12-08",
-      "count": 2
-    },
-    {
-      "date": "2025-12-09",
-      "count": 0
-    },
-    {
-      "date": "2025-12-10",
-      "count": 8
-    },
-    {
-      "date": "2025-12-11",
-      "count": 0
-    },
-    {
-      "date": "2025-12-12",
-      "count": 1
-    },
-    {
-      "date": "2025-12-13",
-      "count": 0
-    },
     {
       "date": "2025-12-14",
       "count": 0
@@ -1559,6 +1531,10 @@
     },
     {
       "date": "2026-12-12",
+      "count": 0
+    },
+    {
+      "date": "2026-12-13",
       "count": 0
     }
   ]
